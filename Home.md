@@ -9,7 +9,7 @@ _This is a UE4 C++ VR Pawn that you can freely use in either your C++ or Bluepri
 * Have at least read the following [SteamVR Project setup guide](https://docs.unrealengine.com/latest/INT/Platforms/SteamVR/QuickStart/2/index.html)
 * If you want to use the project in a pure C++ project and/or want to modify the base code, knowledge of C++.
 
-_Note: THe VRPawn class is completely blueprintable so no knowledge of C++ is required if you just want to use the exposed functions in Blueprint._
+_Note: The VRPawn class is completely blueprintable so no knowledge of C++ is required if you just want to use the exposed functions in Blueprint._
 
 
 **INSTRUCTIONS**
