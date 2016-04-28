@@ -10,4 +10,4 @@ For more info on how to setup Motion Controller Components, you can check out [t
 
 Key thing is that in the Tick event, you need to execute the UpdateGrabbedObject node (under the new VR category) so that your grabbed objects follow along your controller.
 
-Grabbing action can be initiated based on the appropriate motion controller event. You can use this nice button mapping guide for the Vive Controller made by redditor puzzabug as a reference: [http://imgur.com/jgdRuzt](http://imgur.com/jgdRuzt)
+Grabbing action can be initiated based on the appropriate motion controller event. You can use this nice button mapping guide for the Vive Controller made by redditor [puzzabug](https://www.reddit.com/user/puzzabug) as a reference: [http://imgur.com/jgdRuzt](http://imgur.com/jgdRuzt)
