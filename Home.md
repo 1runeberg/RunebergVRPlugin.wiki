@@ -22,4 +22,4 @@ _Note: The VRPawn class is completely blueprintable so no knowledge of C++ is re
 
 [IV. How to configure a generated VRPawn C++ class for use in Blueprint](https://github.com/1runeberg/VR_CPP/wiki/IV.-How-to-configure-a-generated-VRPawn-CPP--class-for-use-in-Blueprint.)
 
-[V. Setting up or Modifying you already build SteamVR Project to use the VRPawn CPP Blueprintable class](https://github.com/1runeberg/VR_CPP/wiki/V.-Setting-up-or-Modifying-your-already-build-SteamVR-Project-to-use-the-VRPawn-CPP-Blueprintable-class)
+[V. Setting up or Modifying you already built SteamVR Project to use the VRPawn CPP Blueprintable class](https://github.com/1runeberg/VR_CPP/wiki/V.-Setting-up-or-Modifying-your-already-built-SteamVR-Project-to-use-the-VRPawn-CPP-Blueprintable-class)
