@@ -1,4 +1,4 @@
-## I. HOW TO SETUP THE PROJECT FOR THE FIRST TIME
+## I. How to setup/unpack/initialize the project for the first time
 
 1) Clone the project to a local directory in a PC with Unreal Engine & SteamVR is installed. Alternatively, download a zipped version of the project and decompress in a local directory. You should then get the following files and folders:
 
