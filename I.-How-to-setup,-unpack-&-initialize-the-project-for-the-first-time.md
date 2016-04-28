@@ -5,7 +5,7 @@
 ![](https://github.com/1runeberg/blobs/blob/master/VR_CPP/2016-04-28%2009_11_32-E__Unreal%20Projects_VR_CPP.png)
 
 
-2) _Right-click_ on the **UProject **file and select **Generate Visual Studio Files**:
+2) _Right-click_ on the **UProject **file and select **Generate Visual Studio Project Files**:
 
 ![](https://github.com/1runeberg/blobs/blob/master/VR_CPP/2016-04-28%2009_12_56-.png)
 
