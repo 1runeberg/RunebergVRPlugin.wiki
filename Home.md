@@ -1,4 +1,11 @@
-Welcome to the VR_CPP wiki!
+Welcome to the Unreal Engine VR-ready Pawn wiki!
+
+_This is a UE4 C++ VR Pawn that you can freely use in either your C++ or Blueprint projects (Pawn is Blueprintable so no knowledge of C++ is required to use it). Contains common VR interface functions and compatible with the VIVE Motion Controllers/Room-Scale VR projects._
+
+**KNOWLEDGE PRE-REQUISITES**
+
+
+**INSTRUCTIONS**
 
 [I. How to setup, unpack & initialize the project for the first time](https://github.com/1runeberg/VR_CPP/wiki/I.-How-to-setup,-unpack-&-initialize-the-project-for-the-first-time)
 
