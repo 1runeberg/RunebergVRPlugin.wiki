@@ -8,6 +8,6 @@ For more info on how to setup Motion Controller Components, you can check out [t
 
 ![](https://github.com/1runeberg/blobs/blob/master/VR_CPP/2016-04-28%2010_21_42-VR_Pawn.png)
 
-Key thing is that in the Tick event, you need to execute the UpdateGrabbedObject node (under the new VR category) so that your grabbed objects follow along your controller.
+* Key thing is that in the Tick event, you need to execute the UpdateGrabbedObject node (under the new VR category) so that your grabbed objects follow along your controller.
 
-Grabbing action can be initiated based on the appropriate motion controller event. You can use this nice button mapping guide for the Vive Controller made by redditor [puzzabug](https://www.reddit.com/user/puzzabug) as a reference: [http://imgur.com/jgdRuzt](http://imgur.com/jgdRuzt)
+* Grabbing action can be initiated based on the appropriate motion controller event. You can use this nice button mapping guide for the Vive Controller made by redditor [puzzabug](https://www.reddit.com/user/puzzabug) as a reference: [http://imgur.com/jgdRuzt](http://imgur.com/jgdRuzt)
