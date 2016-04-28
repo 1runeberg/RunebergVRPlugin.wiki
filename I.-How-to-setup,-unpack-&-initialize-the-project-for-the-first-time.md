@@ -14,3 +14,6 @@
 
 ![](https://github.com/1runeberg/blobs/blob/master/VR_CPP/2016-04-28%2009_14_20-E__Unreal%20Projects_VR_CPP.png)
 
+4) The engine will ask if you want to do a dll rebuild, click **Yes**
+
+![](https://github.com/1runeberg/blobs/blob/master/VR_CPP/2016-04-28%2009_15_41-E__Unreal%20Projects_VR_CPP.png)
