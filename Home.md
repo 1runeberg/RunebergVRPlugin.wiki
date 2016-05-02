@@ -11,6 +11,10 @@ _This is a UE4 C++ VR Pawn that you can freely use in either your C++ or Bluepri
 
 _Note: The VRPawn class is completely blueprintable so no knowledge of C++ is required if you just want to use the exposed functions in Blueprint._
 
+*Click image below to watch the setup/overview video in YouTube:*
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/QFaPWG1H8TM/0.jpg)](https://www.youtube.com/watch?v=QFaPWG1H8TM?vq=hd1080)
+
 
 **INSTRUCTIONS**
 
